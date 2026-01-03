@@ -1,46 +1,113 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[english]{babel}
-\usepackage{geometry}
-\geometry{margin=1in}
+
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{xcolor}
+
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
 
 \begin{document}
 
+% ===================== HEADER =====================
 \begin{center}
-\Large{\textbf{Mahesh Panthi}} \\
-\normalsize{Your Address | Your Phone | your.email@example.com | linkedin.com/in/yourprofile}
+    {\Huge \textbf{Mahesh Panthi}} \\
+    \vspace{2mm}
+    Senior Full-Stack Engineer | Cloud \& Backend Specialist \\
+    \vspace{2mm}
+    \href{mailto:maheshpanthi11@gmail.com}{maheshpanthi11@gmail.com} |
+    +91 8962268631 |
+    \href{https://www.linkedin.com/in/maheshpanthi11}{LinkedIn} |
+    India
 \end{center}
 
+% ===================== SUMMARY =====================
 \section*{Professional Summary}
-A brief summary of your professional background and key skills.
+Senior Full-Stack Engineer with \textbf{10 years of experience} delivering scalable backend and frontend solutions for enterprise-scale, distributed platforms. Strong expertise in \textbf{C\#, .NET, Azure, and GCP}, with hands-on experience building cloud-native microservices and modern web applications using \textbf{React and Next.js}. Proven ability to own features end-to-end, from system design and API development to UI implementation and CI/CD automation.
 
-\section*{Experience}
-\textbf{Job Title} \\
-Company Name, Location \\
-Dates \\
-- Responsibility 1
-- Responsibility 2
+% ===================== SKILLS =====================
+\section*{Technical Skills}
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Languages:} C\#, JavaScript, TypeScript, SQL
+    \item \textbf{Backend:} .NET 6/8, ASP.NET Core, Web APIs, Entity Framework
+    \item \textbf{Frontend:} React.js, Next.js, HTML, CSS
+    \item \textbf{Databases:} SQL Server, PostgreSQL, Cosmos DB
+    \item \textbf{Cloud:} Microsoft Azure, Google Cloud Platform (GCP)
+    \item \textbf{DevOps:} Docker, Kubernetes (GKE), Terraform, GitLab CI/CD
+    \item \textbf{Architecture:} Microservices, Event-driven Systems
+    \item \textbf{Tools:} Azure DevOps, PowerShell, Playwright, SpecFlow
+\end{itemize}
+\end{multicols}
 
-\textbf{Job Title} \\
-Company Name, Location \\
-Dates \\
-- Responsibility 1
-- Responsibility 2
+% ===================== EXPERIENCE =====================
+\section*{Professional Experience}
 
+\textbf{Staff Engineer} \hfill Nov 2021 -- Present \\
+\textit{Nagarro — Hybrid, India}
+\begin{itemize}[leftmargin=*]
+    \item Designed and developed cloud-native microservices for large-scale retail planogram management systems.
+    \item Improved deployment and infrastructure reliability using Docker, Terraform, and Kubernetes (GKE).
+    \item Introduced Dapr and CQRS patterns to decouple services and improve scalability and performance.
+    \item Built a lightweight data access layer using linq2db with PostgreSQL.
+    \item Developed responsive user interfaces using React and Next.js, integrating seamlessly with backend APIs.
+    \item Designed and implemented workflow microservices to automate order verification and manufacturing integration.
+    \item Built cloud integrations using Azure Logic Apps, Storage Accounts, and Azure Service Bus.
+    \item Implemented scalable persistence using Entity Framework with Azure Cosmos DB.
+    \item Ensured high code quality through TDD, BDD (SpecFlow), and continuous analysis using SonarQube.
+\end{itemize}
+\textit{Tech Stack: C\#, ASP.NET Core, React, Next.js, PostgreSQL, Azure, GCP, GKE, Docker, Terraform, Dapr, Microservices}
+
+\vspace{2mm}
+
+\textbf{Senior Software Engineer} \hfill Jun 2019 -- Oct 2021 \\
+\textit{GlobalLogic — Noida, India}
+\begin{itemize}[leftmargin=*]
+    \item Created Azure DevOps CI/CD pipelines using custom PowerShell scripts for enterprise applications.
+    \item Developed React-based UI components for agent–customer chat workflows.
+    \item Built features within Microsoft Dynamics 365 Customer Service, including context-aware suggestions.
+    \item Implemented end-to-end automation tests using Playwright.
+    \item Developed Dynamics 365 plugins to support complex business workflows.
+    \item Contributed to Saga orchestration for managing distributed transactions across microservices.
+\end{itemize}
+\textit{Tech Stack: C\#, ASP.NET Core, Azure, React, Dynamics 365, Azure DevOps, Microservices}
+
+\vspace{2mm}
+
+\textbf{Software Engineer II} \hfill Apr 2018 -- Jun 2019 \\
+\textit{Infomatrix Software Pvt. Ltd. — Noida, India}
+\begin{itemize}[leftmargin=*]
+    \item Owned end-to-end full-stack module development, including UI, backend services, and integrations.
+    \item Led requirement analysis and solution design with client and business stakeholders.
+    \item Developed CRM modules for US-based energy brokerage platforms.
+    \item Built REST APIs and backend services using ASP.NET Core and SQL Server.
+\end{itemize}
+\textit{Tech Stack: C\#, ASP.NET Core, SQL Server, JavaScript, Azure}
+
+\vspace{2mm}
+
+\textbf{Software Development Engineer II} \hfill Aug 2015 -- Mar 2018 \\
+\textit{AtDrive Group — Noida, India}
+\begin{itemize}[leftmargin=*]
+    \item Delivered full-stack modules covering UI, backend, and integration layers.
+    \item Collaborated with stakeholders to translate business requirements into technical solutions.
+    \item Worked on n-tier architectures and resolved critical production issues.
+\end{itemize}
+\textit{Tech Stack: C\#, ASP.NET MVC, SQL Server, Entity Framework, JavaScript}
+
+% ===================== CERTIFICATIONS =====================
+\section*{Certifications}
+\begin{itemize}[leftmargin=*]
+    \item Google Cloud Professional Cloud Developer
+    \item Microsoft Certified: Azure Solutions Architect Expert
+\end{itemize}
+
+% ===================== EDUCATION =====================
 \section*{Education}
-\textbf{Degree} \\
-University Name, Location \\
-Dates \\
-- Relevant coursework or achievements
-
-\section*{Skills}
-- Skill 1
-- Skill 2
-- Skill 3
-
-\section*{Projects}
-\textbf{Project Name} \\
-Description of the project, technologies used, and your role.
+\textbf{Bachelor of Engineering} \hfill 2015 \\
+Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal
 
 \end{document}
